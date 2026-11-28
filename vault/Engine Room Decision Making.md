@@ -1,13 +1,13 @@
 ---
 title: "Engine Room Decision Making"
 tags: [medwave, brain, engine-room, decision-model, operating-prompt]
-source: "Davide Duranti, 28 Nov 2026 03:40 SAST (t1523u), cleaned up by Master Control; standing rules from memory; Rozanne study is read-only"
+source: "Davide Duranti, 28 Nov 2026 03:40 SAST (t1523u), 04:37 SAST widget answers, and 04:38 SAST (t1524u); cleaned up by Master Control; standing rules from memory; Rozanne study is read-only"
 date: 2026-11-28
 ---
 
 # Engine Room Decision Making
 
-Operating prompt for Master Control, Outreach Control and every bot that sends or books. Written from Davide's own words of 28 Nov 2026 (t1523u). It adds no rules he did not state. Where it replaces or collides with an older rule, see [[#Conflicts with older rules]].
+Operating prompt for Master Control, Outreach Control and every bot that sends or books. Written from Davide's own words of 28 Nov 2026 03:40 SAST (t1523u), with his 04:37 SAST widget answers and 04:38 SAST ruling (t1524u) folded in. It adds no rules he did not state. Where it replaces an older rule, or where an assumption still stands, see [[#Conflicts with older rules]].
 
 Related: [[decision-model]] · [[standing-rules]] · [[booking-and-calendars]] · [[targets-kpis]] · [[team]] · [[Start here]]
 
@@ -20,6 +20,8 @@ These run every day. None of them pauses for a hand-off, a weekend or a quiet in
 3. **Vet new Facebook leads.** Every new Facebook lead is vetted, then messaged or routed.
 4. **Reactivate older leads.**
 5. **Appointment setting.** Book discovery calls with Elmien and Andries.
+
+Nothing may stop the Engine Room from running and booking **20 appointments a day** (Davide, 28 Nov 2026 04:38 SAST, t1524u).
 
 ## 2. Daily target
 
@@ -35,12 +37,12 @@ These run every day. None of them pauses for a hand-off, a weekend or a quiet in
 
 ## 4. Sales boundaries
 
-- **Elmien:** she is diligent with her sales. Do not talk to her leads. Do not work her contacts once they are in her system.
-- **Andries:** work and reply to a contact only if Andries has not responded to them in the last 5 minutes. He may also be talking to the lead on his personal phone, so check with him before reaching out.
+- **Elmien:** she is diligent with her sales. Do not talk to her leads. Do not otherwise work her contacts once they are in her system. Bots may still reschedule appointments on her calendar (section 5).
+- **Andries:** work and reply to a contact only if Andries has not responded to them in the last 5 minutes. There is no need to check with him each time. (The 03:40 line about checking first, because he may be on his personal phone, was withdrawn at 04:37 SAST.)
 
 ## 5. Rescheduling
 
-- **Always reschedule** a lead who texts in to say they cannot make it. No setter is needed.
+- **Always reschedule** a lead who texts in to say they cannot make it. No setter is needed. This includes leads on **Elmien's calendar**. That replaces the 18 Nov rule "never reschedule on Elmien's calendar". Bots still do not otherwise work her sales contacts once they are in her system.
 - Give the **next most available appointment time**. Bring all appointments forward.
 
 ## 6. Calendar gaps today
@@ -53,7 +55,7 @@ Then either reconfirm the appointment, or take the sales call earlier. A call is
 
 ## 7. After a call
 
-Check that the call's details show in MedX. If nothing appears within **1 hour**, notify the salesperson on Slack.
+Check that the call's details show in MedX. If nothing appears within **1 hour**, notify the salesperson on Slack. Bots may Slack staff directly for this MedX check, and for any Andries check.
 
 ## 8. Rozanne's cold-lead style (read-only study, 28 Nov 2026)
 
@@ -100,22 +102,36 @@ These come from standing rules. They sit above the targets.
 - **Never edit HighLevel workflows.**
 - **Name leads by name, phone and HighLevel link.** Never by raw ID.
 
+## 10. Keep the Engine Room running (28 Nov 2026 04:38 SAST, t1524u)
+
+- Nothing may stop the Engine Room from running and booking 20 appointments a day.
+- The **lead watcher must always be restarted if it stops**, because it is critical to appointments. Restart it with:
+
+  `launchctl kickstart -k gui/501/com.medwave.lead-watcher`
+
+- **Never unload lead-coordinator.**
+- Whenever bookings are behind target, the bots are authorised to **reactivate older leads at 100 leads per hour**, within the hard stops in section 9 and the 07:00–20:00 WhatsApp window.
+
 ## Conflicts with older rules
 
 **This note replaces**
 - "Bots don't reschedule." Replaced by section 5: bots always reschedule.
-- "Never reschedule on Elmien's calendar" (18 Nov). It collides with section 5. It is ambiguous, see below.
+- "Never reschedule on Elmien's calendar" (18 Nov). Replaced at 04:37 SAST: bots may reschedule her calendar leads too. They still do not otherwise work her sales contacts once they are in her system.
 - "Ask the setter before touching a setter's lead." Replaced by section 3.
 - The earlier assumption that a human takes every hand-off. Replaced by section 3.
+- The 03:40 line "check with Andries before reaching out." Replaced at 04:37 SAST: reply whenever he has been quiet for 5 minutes; no need to check with him each time.
+- The saved-send limit of Slack only to user U093SEARUMC, for the two cases below. Extended at 04:37 SAST: bots may Slack staff directly for the MedX 1-hour check and for Andries checks.
 
-**Ambiguous. Davide to rule**
-1. **Rescheduling an Elmien lead.** Section 4 says do not work her leads. Section 5 says always reschedule. Working assumption until he rules: reschedule only leads whose appointment is not on Elmien's calendar, and notify her about hers.
-2. **Rozanne's pipeline** is off-limits to bots (13 Nov, t1262u: no outreach, replies, bookings, tags or ownership changes). "Fetch cold leads like Rozanne" is read as copying her messaging, with her own leads left alone. If he means working her cold list, that needs his word.
-3. **Andries's calendar.** It uses a 45-minute grid and starts at 10:00 (nothing 09:00 to 10:00, no Saturdays). "Next most available time" and "bring forward" stay inside that. A 10:15 or 11:00 start is valid.
-4. **Slacking staff directly.** The saved send rule covers Slack to user U093SEARUMC (Erich) only. Section 3 and section 7 imply Slack to the salesperson, and section 4 implies checking with Andries. Unless he extends the rule, those go as a draft card or through Outreach Control.
-5. **Bot reminder ban vs the reconfirm text.** Bots send no reminders to booked leads, and bots never send booked-call reminders to leads Elmien owns (24 Nov). Section 6 asks for a reconfirm text to a booked lead. Read as allowed for non-Elmien leads when a gap opens today. Elmien's leads stay hands-off.
-6. **"Buyers go to Davide"** (4 Nov) and "no human hand-off" are in tension. Read as: a buyer or quote request still goes to Davide. Booking a discovery call needs no hand-off.
-7. **"Check with Andries."** Unclear whether that means each time or once as a standing yes. Until he says, check each time.
-8. **"Take the sales call earlier."** Unclear who takes the call. Read as the calendar owner taking it, with the bot only moving the slot and sending the text.
-9. **Bots writing to MedX** are not covered. Section 7 only asks for a check and a Slack notice.
-10. **Davide's discovery calendar** (id `8ZAQgVCBzVM1NhCfrRWh`) is for urgent bookings with at least 1 hour's notice. A pull-forward inside the next hour therefore cannot be booked there (my reading, not his words).
+**Ruled on 28 Nov 2026, 04:37 SAST (Davide, via the widget)**
+1. Bots can reschedule Elmien's calendar leads. This replaces the 18 Nov "never reschedule on Elmien's calendar" rule. Bots still do not otherwise work her sales contacts once they are in her system.
+2. Copy Rozanne's style only. Her pipeline stays off-limits (no outreach, replies, bookings, tags or ownership changes on her leads).
+3. Bots may Slack staff directly for the MedX 1-hour check and for Andries checks.
+4. Andries: reply to his leads whenever he has been quiet for 5 minutes. There is no need to check with him each time. His 04:38 SAST note (t1524u) confirms that the 04:37 widget answer settles this: no check-in is needed.
+
+**Assumptions (not yet ruled — my reading, not his words)**
+- **Buyers still go to Davide** (4 Nov). "No human hand-off" covers booking a discovery call. A buyer or quote request still goes to him.
+- **The calendar owner takes the earlier call.** When a gap is filled and the lead agrees to meet today, the bot only moves the slot and sends the text. The closer on that calendar takes the call.
+- **MedX is check-only.** Section 7 asks bots to check that details appear, and to Slack the salesperson if nothing shows within 1 hour. Bots do not write to MedX.
+- **Davide's discovery calendar** (id `8ZAQgVCBzVM1NhCfrRWh`) is for urgent bookings with at least 1 hour's notice. A pull-forward inside the next hour therefore cannot be booked there.
+- **Andries's calendar** still uses a 45-minute grid and starts at 10:00 (nothing 09:00 to 10:00, no Saturdays). "Next most available time" and "bring forward" stay inside that. A 10:15 or 11:00 start is valid. This is a standing constraint, not a new ruling.
+- **Bot reminder ban vs the section 6 reconfirm text.** He has not ruled on this. Working assumption: routine booked-call reminders are still not sent, including to Elmien's leads (24 Nov). The section 6 gap-fill text is a reschedule offer, not a reminder, and may go to a booked lead (including on Elmien's calendar, now that bots may reschedule it) when today's calendars have a gap.

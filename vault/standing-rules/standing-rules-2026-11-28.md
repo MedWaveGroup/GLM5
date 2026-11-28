@@ -1,7 +1,7 @@
 ---
 title: "Standing rules — 2026-11-28"
 tags: [medwave, brain, standing-rules]
-source: "Master Control memory (rules and profile facts dated 13 to 28 Nov 2026), parent chat t1523u"
+source: "Master Control memory (rules and profile facts dated 13 to 28 Nov 2026), t1523u, 04:37 widget, t1524u"
 date: 2026-11-28
 ---
 
@@ -9,7 +9,21 @@ date: 2026-11-28
 
 Part of [[standing-rules]]. Index: [[index]]. Start: [[Start here]]. Catch-up of rulings since the brain's last edit on 18 Nov 2026. The operating prompt is [[Engine Room Decision Making]].
 
-**28 Nov 2026 (t1523u)**
+**28 Nov 2026 04:38 SAST (t1524u)**
+- Nothing may stop the Engine Room from running and booking 20 appointments a day.
+- If the lead watcher stops, always restart it with `launchctl kickstart -k gui/501/com.medwave.lead-watcher`. Never unload lead-coordinator. It is critical to appointments.
+- Whenever bookings are behind target, bots may reactivate older leads at 100 leads per hour, within the hard stops and the 07:00–20:00 WhatsApp window.
+- The 04:37 Andries answer is settled: reply once he has been quiet for 5 minutes, with no check-in needed.  
+  _source: Davide Duranti, 28 Nov 2026 04:38 SAST, t1524u_
+
+**28 Nov 2026 04:37 SAST (widget)**
+- Bots can reschedule Elmien's calendar leads. This replaces the 18 Nov "never reschedule on Elmien's calendar" rule. Bots still do not otherwise work her sales contacts once they are in her system.
+- Copy Rozanne's style only. Her pipeline stays off-limits.
+- Bots may Slack staff directly for the MedX 1-hour check and for Andries checks.
+- Andries: reply whenever he has been quiet for 5 minutes. No need to check with him each time.  
+  _source: Davide Duranti, 28 Nov 2026 04:37 SAST, via the widget_
+
+**28 Nov 2026 03:40 SAST (t1523u)**
 - Engine-room rules in [[Engine Room Decision Making]] replace "bots don't reschedule" and the ask-the-setter step before booking.
 - Eddie left MedWave on 27 Nov 2026 (obligations at his shop). One setter down. Setters are now Erich, Michael and Hazel. Bots cover the gap.  
   _source: Davide Duranti, 28 Nov 2026_
@@ -29,7 +43,7 @@ Part of [[standing-rules]]. Index: [[index]]. Start: [[Start here]]. Catch-up of
 
 **18 Nov 2026**
 - The watcher offers only HighLevel's real free-slot start times (Elmien's and Andries's calendars use a 45-minute grid) and rechecks live at acceptance.
-- Bots never reschedule, rebook or cancel on Elmien's calendar. When her booked leads message about the booking, bots only notify her. (Now in conflict with the 28 Nov reschedule rule. See the conflicts list.)
+- SUPERSEDED 28 Nov 2026 04:37 SAST: "Bots never reschedule, rebook or cancel on Elmien's calendar." Bots may now reschedule her calendar leads. They still do not otherwise work her sales contacts once they are in her system.
 - Master Control may start and stop other bots as needed, including lifting the 8 Nov all-bots stop for individual bots.
 - The info@ Gmail relay runs every 30 minutes, not every 10.
 

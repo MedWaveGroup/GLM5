@@ -2,6 +2,9 @@
 
 ## 2026-11-28: Engine Room Decision Making and catch-up of rulings
 
+**Updated later on 28 Nov 2026**
+- Folded in Davide's 04:37 SAST widget answers (Elmien calendar reschedule allowed; Rozanne style only; Slack staff for MedX and Andries checks; Andries 5-minute quiet window with no check-in) and his 04:38 SAST ruling (t1524u): nothing may stop the Engine Room from booking 20 appointments a day; always restart the lead watcher with `launchctl kickstart -k gui/501/com.medwave.lead-watcher`; never unload lead-coordinator; when behind target, reactivate older leads at 100 per hour inside the hard stops and the WhatsApp window.
+
 **Added**
 - `vault/Engine Room Decision Making.md`: Davide's 28 Nov 2026 operating prompt (t1523u), cleaned up. Never-stop imperatives, 2,000 sends and 20 HQ sets, booking authority, sales boundaries, rescheduling, calendar gaps, MedX check, hard stops, a read-only study of Rozanne's cold-lead style, and a conflicts list.
 - `vault/davide-decisions/davide-decisions-2026-11-28.md` and `vault/standing-rules/standing-rules-2026-11-28.md`: the new rulings plus a catch-up of rulings from 13 to 27 Nov (Eddie leaving, no helmets, discovery calendar, watcher fail-closed, Elmien reminder ban).
