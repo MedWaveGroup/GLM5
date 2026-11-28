@@ -19,6 +19,7 @@ This is the MedWave manager brain for Master Control. Answer from a rule or from
 
 - [[index]] — every note
 - [[decision-model]] — how Davide decides, and the HQ rubric
+- [[Engine Room Decision Making]] — the never-stop operating prompt (28 Nov 2026): 2,000 sends, 20 HQ sets, booking authority, sales boundaries
 - [[standing-rules]] — rule cards and the fact log
 - [[team]] — one note per person
 - [[lead-handling]] · [[objections]] · [[decisions]] · [[booking-and-calendars]] · [[targets-kpis]]

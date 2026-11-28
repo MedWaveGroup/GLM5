@@ -1,5 +1,18 @@
 # Changelog
 
+## 2026-11-28: Engine Room Decision Making and catch-up of rulings
+
+**Added**
+- `vault/Engine Room Decision Making.md`: Davide's 28 Nov 2026 operating prompt (t1523u), cleaned up. Never-stop imperatives, 2,000 sends and 20 HQ sets, booking authority, sales boundaries, rescheduling, calendar gaps, MedX check, hard stops, a read-only study of Rozanne's cold-lead style, and a conflicts list.
+- `vault/davide-decisions/davide-decisions-2026-11-28.md` and `vault/standing-rules/standing-rules-2026-11-28.md`: the new rulings plus a catch-up of rulings from 13 to 27 Nov (Eddie leaving, no helmets, discovery calendar, watcher fail-closed, Elmien reminder ban).
+- A dated 28 Nov section in `decision-model.md` (vault and sources) on how Davide decides.
+
+**Changed**
+- `vault/team/eddie.md`, `vault/team/rozanne.md`, `vault/Start here.md`, `vault/index.md`: links and status.
+
+**Not changed**
+- Live watcher code, routines and HighLevel settings. Documentation only.
+
 ## 2026-11-12: Knowledge base, Ollama-first process flow and gap fixes
 
 **Added**

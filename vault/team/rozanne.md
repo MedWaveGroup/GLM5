@@ -14,6 +14,8 @@ Slack ID: not confirmed in this export.
 
 Sees the Notion work with Davide, Ian, and Francois. NDAs are chased via Rozanne and Ian.
 
+Cold-lead style (read-only study, 28 Nov 2026): see [[Engine Room Decision Making#8. Rozanne's cold-lead style (read-only study, 28 Nov 2026)]]. Her HighLevel pipeline is off-limits to bots.
+
 Related: [[team]] · [[standing-rules]] · [[index]] · [[Start here]]
 
 ## From the team log

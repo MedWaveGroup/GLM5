@@ -12,7 +12,9 @@ Role: Setter.
 
 Slack: `U0AEPSHA4FK`.
 
-Setter under Francois. There is a later note that Sterrenberg said Eddie is not a BDR; reconcile before changing HighLevel ownership.
+**Left MedWave on 27 Nov 2026** (obligations at his shop). The bots cover his shortfall, see [[Engine Room Decision Making]]. Do not assign new leads to him.
+
+Setter under Francois (until 27 Nov 2026). There is a later note that Sterrenberg said Eddie is not a BDR; reconcile before changing HighLevel ownership.
 
 Related: [[team]] · [[standing-rules]] · [[index]] · [[Start here]]
 

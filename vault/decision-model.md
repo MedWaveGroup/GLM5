@@ -127,3 +127,22 @@ Built only from evidence in this export.
 - US leads: no evidence of which sales calendar or closer handles US bookings (US is email-only).
 - How to split new HQ bookings between Andries and Elmien beyond round robin; when Davide's own calendar is used.
 - Whether "walkthrough-only" past attendees who reply positively can go straight to a closer.
+
+## 28 Nov 2026 update: how Davide decides (Master Control, from t1523u and recent rulings)
+
+Full operating prompt: [[Engine Room Decision Making]]. Older rows above stay as they were. Where this section differs, it is the newer word.
+
+**How he decides**
+- **Speed over permission.** Bots book and reply first. The setter's own slowness (they do not reach leads within 2 minutes) is the reason he gives for dropping the ask-first step. Rule of thumb: if waiting for a human costs the lead, do not wait.
+- **Volume and quality together.** 2,000 unique sends a day, aimed at 20 HQ sets a day directly with Elmien and Andries. Inputs create outputs, and the HQ count is the check on the volume.
+- **The engine room never stops.** In order: marketing, daily cold-lead fetching (modelled on Rozanne's style), vetting new Facebook leads, reactivating older leads, appointment setting.
+- **Protect the diligent closer.** Elmien works her sales well, so bots stay out of her leads and contacts once they are in her system.
+- **Check before stepping on Andries.** Bots act on his contacts only if he has not responded in the last 5 minutes, and they check with him first, because he may be on his personal phone.
+- **Bots fill staffing gaps.** Eddie left on 27 Nov 2026. Davide asked the bots to make up that setter's shortfall rather than wait for a replacement.
+- **Always pull appointments forward.** Reschedule at once to the next most available slot. If today's calendars have gaps, offer the booked lead an earlier slot, then reconfirm or take the call.
+- **Verify outcomes in MedX.** After a call, the details must show in MedX. If nothing appears within 1 hour, tell the salesperson on Slack.
+- **Tell Davide only what he must know or decide** (t1349u, 17 Nov): buyers or quote requests, calls on his calendar, and draft cards only he can send.
+
+**Still true, from earlier rulings**
+- Buyers go to Davide. Hard stops (DND, opt-out, Barefoot, DES, CPD pricing, helmets, 07:00 to 20:00 WhatsApp, 50 emails a day, no repeated wording, 24 hours after any contact) sit above the targets.
+- Open questions where this update collides with older rules are listed in [[Engine Room Decision Making#Conflicts with older rules]].

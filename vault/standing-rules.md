@@ -71,3 +71,4 @@ Here are 6 short bullet points summarizing the most important durable points fro
 - [[standing-rules/standing-rules-2026-11-12|2026 11 12]]
 
 Related: [[index]] · [[Start here]] · [[decision-model]]
+- [[standing-rules/standing-rules-2026-11-28|2026 11 28]]

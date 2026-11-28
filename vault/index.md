@@ -25,6 +25,7 @@ Built from the 9 Nov 2026 export. Facts stay dated and sourced. Start at [[Start
 - [[objections]] (18 items)
 - [[decisions]] (9 items)
 - [[decision-model]] — how Davide decides, plus the HQ rubric
+- [[Engine Room Decision Making]] — the never-stop operating prompt, 28 Nov 2026
 - [[Start here]]
 - [[Smartbot/Smartbot|Smartbot]] — continuous-improvement hub (paused since 6 Nov 2026)
 
